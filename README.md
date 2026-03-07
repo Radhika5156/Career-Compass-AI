@@ -1,126 +1,155 @@
-Career Compass AI
+# 🚀 Career Compass AI
 
-Career Compass AI is an AI-powered career guidance platform that helps students discover the most suitable career paths based on their interests, skills, and aptitude.
+**Career Compass AI** is an AI-powered career guidance platform that
+helps students discover suitable career paths based on their interests,
+skills, and aptitude.
 
-The system analyzes responses from a career aptitude test and uses machine learning models to recommend careers along with learning roadmaps and resources.
+The system analyzes answers from a career aptitude test and recommends
+the most suitable careers along with learning roadmaps and resources.
 
- Features
+------------------------------------------------------------------------
 
-✔ AI-powered career recommendations
-✔ MCQ-based career aptitude test
-✔ Personalized career dashboard
-✔ Skill analysis visualization
-✔ Career learning roadmap
-✔ AI career chat assistant
+# 🌟 Features
+
+✔ AI-powered career recommendations\
+✔ MCQ-based career aptitude test\
+✔ Personalized career dashboard\
+✔ Skill analysis visualization\
+✔ Career learning roadmap\
+✔ AI career chat assistant\
 ✔ Responsive UI with light/dark mode
 
- Tech Stack
-Frontend
+------------------------------------------------------------------------
 
-React.js
+# 🧠 Tech Stack
 
-Bootstrap
+## 🎨 Frontend
 
-Chart.js
+-   React.js
+-   Bootstrap
+-   Chart.js
 
-Backend
+## ⚙️ Backend
 
-Node.js
+-   Node.js
+-   Express.js
+-   MongoDB
 
-Express.js
+## 🤖 Machine Learning
 
-MongoDB
+-   Python
+-   Scikit-learn
+-   Pandas
+-   NumPy
 
-Machine Learning
+------------------------------------------------------------------------
 
-Python
+# 📸 Project Screenshots
 
-Scikit-learn
+## 🏠 Home / Landing Page
 
-Pandas
+![Home](images/home-landing-page.png)
 
-NumPy
+## 🔐 Login Page
 
- Project Screenshots
- Home / Landing Page
+![Login](images/login-page.png)
 
- Login Page
+## 📝 User Registration
 
- User Registration
+![Signup](images/signup-page.png)
 
- Career Aptitude Test
+## 🧠 Career Aptitude Test
 
- Career Recommendation Dashboard
+![Test](images/career-aptitude-test.png)
 
- Explore Career Options
+## 📊 Career Recommendation Dashboard
 
- Career Details
+![Dashboard](images/career-dashboard.png)
 
- Career Learning Roadmap
+## 🔍 Explore Career Options
 
- Learning Resources
+![Explore](images/explore-careers.png)
 
- AI Career Chat Assistant
+## 📄 Career Details
 
-🏗️ Project Architecture
-User
-  ↓
-React Frontend
-  ↓
-Node.js + Express API
-  ↓
-Machine Learning Model (Python)
-  ↓
+![Career Details](images/career-details.png)
+
+## 🛣 Career Learning Roadmap
+
+![Roadmap](images/career-roadmap.png)
+
+## 📚 Learning Resources
+
+![Resources](images/learning-resources.png)
+
+## 🤖 AI Career Chat Assistant
+
+![Chat](images/ai-career-chat.png)
+
+------------------------------------------------------------------------
+
+# 🏗️ Project Architecture
+
+User\
+↓\
+React Frontend\
+↓\
+Node.js + Express API\
+↓\
+Machine Learning Model (Python)\
+↓\
 MongoDB Database
 
-The frontend communicates with the backend API, which processes user data and interacts with the ML model to generate career predictions.
+The frontend communicates with the backend API, which processes user
+data and interacts with the machine learning model to generate career
+predictions.
 
-⚙️ Installation
- Clone Repository
-git clone https://github.com/yourusername/career-compass-ai.git
+------------------------------------------------------------------------
+
+# ⚙️ Installation
+
+## 1️⃣ Clone Repository
+
+git clone https://github.com/yourusername/career-compass-ai.git\
 cd career-compass-ai
- Install Frontend Dependencies
-cd frontend
-npm install
+
+## 2️⃣ Install Frontend
+
+cd frontend\
+npm install\
 npm start
- Install Backend Dependencies
-cd backend
-npm install
+
+## 3️⃣ Install Backend
+
+cd backend\
+npm install\
 node server.js
- Run Machine Learning Model
-cd ml-model
+
+## 4️⃣ Run Machine Learning Model
+
+cd ml-model\
 python model.py
- Future Improvements
 
-More advanced ML prediction models
+------------------------------------------------------------------------
 
-Career demand analysis using real job market data
+# 🚀 Future Improvements
 
-Resume analyzer feature
+-   Advanced ML prediction models
+-   Career demand analysis using job market data
+-   Resume analyzer feature
+-   Internship recommendation system
+-   AI chatbot improvements
 
-Internship recommendations
+------------------------------------------------------------------------
 
-AI chatbot improvements
+# 👩‍💻 Author
 
- Author
-
-Priyanka Vyas
-
+**Priyanka Vyas**\
 AI & Web Development Enthusiast
 
- Support
+------------------------------------------------------------------------
 
-If you like this project, please star ⭐ the repository to support it.
+# ⭐ Support
 
- Result
-
-When someone visits your GitHub, they will clearly understand:
-
-1️⃣ Landing page
-2️⃣ Authentication system
-3️⃣ Career aptitude test
-4️⃣ AI career recommendation
-5️⃣ Career dashboard
-6️⃣ Career exploration
-7️⃣ Learning roadmap
-8️⃣ AI assistant
+If you like this project, please **star ⭐ the repository** to support
+it.
