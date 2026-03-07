@@ -48,43 +48,43 @@ the most suitable careers along with learning roadmaps and resources.
 
 ## 🏠 Home / Landing Page
 
-![Home](images/home-landing-page.png)
+![Home](Image/home-landing-page.png)
 
 ## 🔐 Login Page
 
-![Login](images/login-page.png)
+![Login](Images/login-page.png)
 
 ## 📝 User Registration
 
-![Signup](images/signup-page.png)
+![Signup](Image/signup-page.png)
 
 ## 🧠 Career Aptitude Test
 
-![Test](images/career-aptitude-test.png)
+![Test](Image/career-aptitude-test.png)
 
 ## 📊 Career Recommendation Dashboard
 
-![Dashboard](images/career-dashboard.png)
+![Dashboard](Image/career-dashboard.png)
 
 ## 🔍 Explore Career Options
 
-![Explore](images/explore-careers.png)
+![Explore](Image/explore-careers.png)
 
 ## 📄 Career Details
 
-![Career Details](images/career-details.png)
+![Career Details](Image/career-details.png)
 
 ## 🛣 Career Learning Roadmap
 
-![Roadmap](images/career-roadmap.png)
+![Roadmap](Image/career-roadmap.png)
 
 ## 📚 Learning Resources
 
-![Resources](images/learning-resources.png)
+![Resources](Image/learning-resources.png)
 
 ## 🤖 AI Career Chat Assistant
 
-![Chat](images/ai-career-chat.png)
+![Chat](Image/ai-career-chat.png)
 
 ------------------------------------------------------------------------
 
