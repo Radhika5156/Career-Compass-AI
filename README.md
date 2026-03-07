@@ -144,7 +144,7 @@ python model.py
 
 # 👩‍💻 Author
 
-**Priyanka Vyas**\
+**Radhika Dilip Vyas**\
 AI & Web Development Enthusiast
 
 ------------------------------------------------------------------------
