@@ -64,7 +64,11 @@ the most suitable careers along with learning roadmaps and resources.
 
 ## 📊 Career Recommendation Dashboard
 
-![Dashboard](Image/career-dashboard.png.png)
+![Dashboard](Image/dashboard-career-results.png)
+
+## 🌙 Dashboard (Dark Mode)
+
+![Dashboard Dark](Image/dashboard-dark-mode.png.png)
 
 ## 🔍 Explore Career Options
 
