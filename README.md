@@ -52,7 +52,7 @@ the most suitable careers along with learning roadmaps and resources.
 
 ## 🔐 Login Page
 
-![Login](Images/login-page.png.png)
+![Login](Image/login-page.png.png)
 
 ## 📝 User Registration
 
